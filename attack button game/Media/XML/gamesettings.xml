@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+
+<!-- Game settings -->
+
+<settings>
+  <game name="Top Down Game Prototype" />
+  <renderer width="1024" height="768"/>
+   
+  <font file="Media\Fonts\AverageSans_24.spritefont"/>
+
+  <!-- sprites -->
+   
+  <sprites path="Media\Images">
+    <sprite name="floor" file="floor.png"/>
+    <sprite name="player" file="player.png"/>
+    <sprite name="turret" file="turret.png"/>
+    <sprite name="bullet" file="bullet.png"/>
+    <sprite name="bullet2" file="bullet2.png"/>
+    <sprite name="smoke" file="graysmoke.png"/>
+    <sprite name="spark" file="spark.png"/>
+    <sprite name="aqua" file="aqua 2.jpg"/>
+    <sprite name="ball" file="ball_king.png"/>
+    <sprite name="green" file="green_vessel2.png"/>
+    <sprite name="rucks" file="Rucks.png"/>
+    <sprite name="textBox" file="text_box.png"/>
+    <sprite name="badEnd" file="bad_end.png"/>
+    <sprite name="ballIntro" file="ball_intro.png"/>
+    <sprite name="ballKill" file="ball_kill.png"/>
+    <sprite name="bd1" file="BD1.png"/>
+    <sprite name="bdcommand1" file="BDcommand1.png"/>
+    <sprite name="bdtalk1" file="BDtalk1.png"/>
+    <sprite name="bdtalk2" file="BDtalk2.png"/>
+    <sprite name="bdtalk3" file="BDtalk3.png"/>
+    <sprite name="death" file="death.png"/>
+    <sprite name="gd1" file="GD1.png"/>
+    <sprite name="gdcommand1" file="GDcommand1.png"/>
+    <sprite name="gdintro" file="GDintro.png"/>
+    <sprite name="gdkill" file="GDkill.png"/>
+    <sprite name="gdtalk1" file="GDtalk1.png"/>
+    <sprite name="goodEnd" file="good_end.png"/>
+    <sprite name="intro" file="intro.png"/>
+    <sprite name="rd1" file="RD1.png"/>
+    <sprite name="rdcommand1" file="RDcommand1.png"/>
+    <sprite name="rdcommand2" file="RDcommand2.png"/>
+    <sprite name="rdkill" file="RDkill.png"/>
+    <sprite name="rdtalk1" file="RDtalk1.png"/>
+    <sprite name="rdtalk2" file="RDtalk2.png"/>
+    <sprite name="rdtalk3" file="RDtalk3.png"/>
+    <sprite name="rdtalk4" file="RDtalk4.png"/>
+    <sprite name="rucksIntro" file="rucks_intro.png"/>
+    <sprite name="arrow" file="arrow.png"/>
+  </sprites>
+
+  <!-- sound -->
+  
+  <sounds  path="Media\Sounds">
+    <sound name="gun" file="44magnum.wav" instances="8"/>
+    <sound name="ricochet" file="ricochet.wav" instances="8"/>
+    <sound name="clang" file="clang.wav" instances="4"/>
+    <sound name="grunt" file="umph.wav" instances="4"/>
+    <sound name="start" file="start.wav" instances="4"/>
+  </sounds>
+</settings>

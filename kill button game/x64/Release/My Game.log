@@ -1,0 +1,6 @@
+﻿  Game.cpp
+  TextBox.cpp
+  Generating code
+  Not all modules are compiled with -Gy (function comdat), build without incremental LTCG.
+  Finished generating code
+  My Game.vcxproj -> C:\Users\natha\OneDrive\Documents\GameDev 2021\Game physics demos\top down game\1. Top Down Game\x64\Release\Game.exe
